@@ -1,0 +1,17 @@
+..\obj\delay_my.o: ..\SYSTEM\delay\delay_my.c
+..\obj\delay_my.o: ..\SYSTEM\delay\delay_my.h
+..\obj\delay_my.o: ..\USER\stm32f10x.h
+..\obj\delay_my.o: ..\CORE\core_cm3.h
+..\obj\delay_my.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\obj\delay_my.o: ..\USER\system_stm32f10x.h
+..\obj\delay_my.o: ..\USER\stm32f10x_conf.h
+..\obj\delay_my.o: ..\STM32F10x_FWLib\inc\stm32f10x_adc.h
+..\obj\delay_my.o: ..\USER\stm32f10x.h
+..\obj\delay_my.o: ..\STM32F10x_FWLib\inc\stm32f10x_dma.h
+..\obj\delay_my.o: ..\STM32F10x_FWLib\inc\stm32f10x_flash.h
+..\obj\delay_my.o: ..\STM32F10x_FWLib\inc\stm32f10x_fsmc.h
+..\obj\delay_my.o: ..\STM32F10x_FWLib\inc\stm32f10x_gpio.h
+..\obj\delay_my.o: ..\STM32F10x_FWLib\inc\stm32f10x_rcc.h
+..\obj\delay_my.o: ..\STM32F10x_FWLib\inc\stm32f10x_tim.h
+..\obj\delay_my.o: ..\STM32F10x_FWLib\inc\stm32f10x_usart.h
+..\obj\delay_my.o: ..\STM32F10x_FWLib\inc\misc.h

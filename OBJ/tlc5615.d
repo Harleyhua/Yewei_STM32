@@ -1,0 +1,17 @@
+..\obj\tlc5615.o: ..\SYSTEM\tlc5615\tlc5615.c
+..\obj\tlc5615.o: ..\SYSTEM\tlc5615\tlc5615.h
+..\obj\tlc5615.o: ..\USER\stm32f10x.h
+..\obj\tlc5615.o: ..\CORE\core_cm3.h
+..\obj\tlc5615.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\obj\tlc5615.o: ..\USER\system_stm32f10x.h
+..\obj\tlc5615.o: ..\USER\stm32f10x_conf.h
+..\obj\tlc5615.o: ..\STM32F10x_FWLib\inc\stm32f10x_adc.h
+..\obj\tlc5615.o: ..\USER\stm32f10x.h
+..\obj\tlc5615.o: ..\STM32F10x_FWLib\inc\stm32f10x_dma.h
+..\obj\tlc5615.o: ..\STM32F10x_FWLib\inc\stm32f10x_flash.h
+..\obj\tlc5615.o: ..\STM32F10x_FWLib\inc\stm32f10x_fsmc.h
+..\obj\tlc5615.o: ..\STM32F10x_FWLib\inc\stm32f10x_gpio.h
+..\obj\tlc5615.o: ..\STM32F10x_FWLib\inc\stm32f10x_rcc.h
+..\obj\tlc5615.o: ..\STM32F10x_FWLib\inc\stm32f10x_tim.h
+..\obj\tlc5615.o: ..\STM32F10x_FWLib\inc\stm32f10x_usart.h
+..\obj\tlc5615.o: ..\STM32F10x_FWLib\inc\misc.h
